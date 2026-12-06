@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet</title>
+    <link rel="stylesheet" href="prtflstyle.css">
+    <link rel="stylesheet" href="projet.css">
+</head>
+<body>
+    <header>
+        <nav class="navigation">
+            <a href="index.html">Acceuil</a>
+            <a href="projet.html">👉Projet</a>
+            <a href="apropos.html">A propos</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="contact.html">Contact</a>
+            <a href="cv.html">Télécharger mon CV</a>
+        </nav>
+    </header>
+    <main>
+        <section class="projet">
+            <h1>Mes Projet</h1>
+            <div class="grid">
+                <article class="photo">
+                    <section class="sary">
+                        <img src="poubelle.jpg" alt="Poubelle">
+                        <div class="first">
+                           <h2>Poubelle intelligent</h2>
+                           <h3>Description courte (pour la carte)</h3>
+                           <p>Poubelle qui s'ouvre automatiquement lorsqu'une main s'approche, sans aucun contact. Un second capteur surveille son niveau de remplissage et déclenche une alerte lumineuse et sonore quand elle est pleine</p>
+                           <h3>Étiquettes (technologies)</h3>
+                           <ul>
+                            <li>2 capteurs à ultrasons</li>
+                            <li>Moteur</li>
+                            <li>Buzzer</li>
+                            <li>LED</li>
+                            <li>Breadboard</li>
+                            <li>Microcontrôleur:ESP32 et arduino UNO</li>
+                           </ul>
+                           <h3>Détail du fonctionnement</h3>
+                           <ol>
+                               <li>Le capteur ultrasons n°1 détecte une main à quelques centimètres</li>
+                               <li>Le moteur ouvre le couvercle, puis le referme après quelques secondes</li>
+                               <li>Le capteur ultrasons n°2 mesure la hauteur des déchets.</li>
+                               <li>Si le seuil est atteint, le buzzer sonne et la LED s'allume.</li>
+                           </ol>
+                        </div>
+                    </section>
+                </article>
+                <div class="contenu">
+                    <video controls width="100%">
+                            <source src="poubelle-demo.mp4" type="video/mp4">
+                                Votre navigateur ne supporte pas la vidéo.
+                    </video>                  
+                </div>
+                
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,142 @@
+/* ===== Base ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.45;
+    color: #333;
+    background-color: #e5e5e5;
+}
+
+/* ===== Page A4 : 2 colonnes (Flex) ===== */
+.cv {
+    display: flex;
+    width: 794px;
+    min-height: 1123px;
+    margin: 20px auto;
+    background: white;
+}
+
+/* ===== Colonne gauche (barre sombre) ===== */
+.gauche {
+    width: 260px;
+    background: #2c3e50;
+    color: white;
+    padding: 0 20px 30px;
+}
+
+.photo {
+    display: block;
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    margin: 0 -20px 25px;   /* la photo touche les bords de la barre */
+}
+
+.gauche section {
+    margin-bottom: 22px;
+}
+
+.gauche h2 {
+    font-size: 15px;
+    letter-spacing: 2px;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+    border-bottom: 3px solid greenyellow;
+}
+
+.gauche ul {
+    list-style: none;
+}
+
+.gauche li {
+    margin-bottom: 6px;
+}
+
+/* ===== Colonne droite ===== */
+.droite {
+    flex: 1;
+    padding: 35px 30px;
+}
+
+.droite header {
+    margin-bottom: 25px;
+}
+
+.droite h1 {
+    font-size: 24px;
+    color: #2c3e50;
+    line-height: 1.2;
+}
+
+.titre {
+    margin-top: 6px;
+    font-size: 14px;
+    color: #555;
+}
+
+.droite section {
+    margin-bottom: 20px;
+}
+
+.droite h2 {
+    font-size: 16px;
+    color: #2c3e50;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+    border-bottom: 3px solid #2c3e50;
+}
+
+.liste-simple {
+    list-style: none;
+}
+
+.liste-simple li {
+    margin-bottom: 6px;
+}
+
+.bloc {
+    margin-bottom: 12px;
+}
+
+.bloc h3 {
+    font-size: 13px;
+    color: #2c3e50;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.bloc h3 span {
+    font-weight: normal;
+    color: #777;
+}
+
+.techno {
+    color: #666;
+    font-style: italic;
+}
+
+/* ===== Impression / export PDF ===== */
+@page {
+    size: A4;
+    margin: 0;
+}
+
+@media print {
+    body {
+        background: white;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .cv {
+        margin: 0;
+        height: 1123px;
+    }
+}

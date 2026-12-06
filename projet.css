@@ -1,0 +1,33 @@
+.projet{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.sary img{
+    width: 300px;
+    border-radius: 12px;
+}
+.sary{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+.contenu{
+    width: 300px;
+    border-radius: 12px;    
+}
+ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+.first{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.grid{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}

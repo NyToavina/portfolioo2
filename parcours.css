@@ -1,0 +1,14 @@
+.parcours {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.ovaina {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+img {
+    width: 300px;
+    border-radius: 12px;
+}

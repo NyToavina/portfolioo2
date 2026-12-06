@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!-- saved from url=(0038)file:///D:/portfolio/cvPrincipale.html -->
+<html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - RAZAFIMAHENINA Fanojo NyAina Toavina</title>
+    <link rel="stylesheet" href="./CV - RAZAFIMAHENINA Fanojo NyAina Toavina_files/cvprincipale.css">
+</head>
+<body>
+    <div class="cv">
+
+        <!-- ===== COLONNE GAUCHE ===== -->
+        <aside class="gauche">
+            <img class="photo" src="./CV - RAZAFIMAHENINA Fanojo NyAina Toavina_files/cv.jpg" alt="Photo de Toavina">
+
+            <section>
+                <h2>Profil</h2>
+                <p>Étudiant en L2 Informatique à l'ISPM, passionné par l'algorithmique, la programmation et l'électronique embarquée. Calme et rigoureux, je reste concentré face aux problèmes techniques et j'aime apprendre en réalisant des projets.</p>
+            </section>
+
+            <section>
+                <h2>Contact</h2>
+                <ul>
+                    <li>📍 Ambatoroka, Antananarivo</li>
+                    <li>✉️ nytoavina.p25@gmail.com</li>
+                    <li>📞 033 93 175 93</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Langues</h2>
+                <ul>
+                    <li>Malagasy : maternel</li>
+                    <li>Français : courant</li>
+                    <li>Anglais : intermédiaire</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Centres d'intérêt</h2>
+                <ul>
+                    <li>Sports : basketball, vélo, natation</li>
+                    <li>Voyages</li>
+                    <li>Jeux vidéo</li>
+                    <li>Dessin</li>
+                </ul>
+            </section>
+        </aside>
+
+        <!-- ===== COLONNE DROITE ===== -->
+        <main class="droite">
+            <header>
+                <h1>RAZAFIMAHENINA Fanojo NyAina Toavina</h1>
+                <p class="titre">Étudiant développeur Web ; systèmes embarqués</p>
+            </header>
+
+            <section>
+                <h2>Formation</h2>
+                <ul class="liste-simple">
+                    <li><strong>2026 – aujourd'hui</strong> : Licence 2 Informatique, ISPM</li>
+                    <li><strong>2025 – 2026</strong> : Licence 1 Informatique / Électronique, ISPM</li>
+                    <li><strong>2024 – 2025</strong> : Cursus du programme SESAME, Antananarivo</li>
+                    <li><strong>2024</strong> : Baccalauréat série C, Lycée Saint-Jean de Matha, Moramanga</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Expérience</h2>
+                <div class="bloc">
+                    <h3>Stage de découverte chez Astek Madagascar <span>Juillet 2025</span></h3>
+                    <p>Participation à la création d'une application de gestion de budget en Java.</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Projets</h2>
+                <div class="bloc">
+                    <h3>Poubelle intelligente</h3>
+                    <p>S'ouvre automatiquement à l'approche d'une main et alerte (buzzer + LED) quand elle est pleine.</p>
+                    <p class="techno">2 capteurs à ultrasons, moteur, buzzer, LED, breadboard, microcontrôleur</p>
+                </div>
+                <div class="bloc">
+                    <h3>Application de gestion de budget</h3>
+                    <p>Suivi des revenus et des dépenses, développée en Java.</p>
+                </div>
+                <div class="bloc">
+                    <h3>Application de gestion de données &amp; stock</h3>
+                    <p>Analyse des besoins et modélisation de la base de données.</p>
+                    <p class="techno">Java, SQL</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Compétences</h2>
+                <ul class="liste-simple">
+                    <li><strong>Langages</strong> : Java, Python, C, SQL, HTML/CSS</li>
+                    <li><strong>Savoir-faire</strong> : développement d'applications, modélisation de données, algorithmique, intégration web, électronique embarquée</li>
+                    <li><strong>Méthode</strong> : gestion de projet informatique, collaboration en équipe agile</li>
+                    <li><strong>Qualités</strong> : rigueur, ponctualité, respect, fiabilité</li>
+                </ul>
+            </section>
+        </main>
+
+    </div>
+
+
+</body></html>
