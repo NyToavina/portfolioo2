@@ -4,8 +4,11 @@
     gap: 40px;
 }
 .sary img{
-    width: 300px;
+    width: 100%;
+    max-width: 300px;   /* taille maximale sur PC */
+    height: auto;       /* garde les proportions */
     border-radius: 12px;
+    display: block;
 }
 .sary{
     display: flex;
@@ -30,4 +33,16 @@ ul{
     display: flex;
     flex-direction: column;
     gap: 10px;
+}
+@media (min-width: 768px) {
+    .sary img {
+        max-width: 400px;
+    }
+}
+
+/* PC (≥ 1024px) */
+@media (min-width: 1024px) {
+    .sary img {
+        max-width: 500px;
+    }
 }
