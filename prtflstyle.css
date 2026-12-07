@@ -29,10 +29,16 @@ header {
     font-weight: bold;
     transition: transform 0.3s ease; 
 }
+buton {
+    transition: transform 0.3s ease;
+}
 
 .navigation a:hover {
     color: greenyellow;
     transform: translateY(-4px);
+}
+button:hover {
+   transform: translateY(-20px); 
 }
 
 /* ===== Section accueil : texte à gauche, image à droite ===== */
