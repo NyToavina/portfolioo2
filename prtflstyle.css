@@ -30,7 +30,7 @@ header {
     transition: transform 0.3s ease; 
 }
 buton {
-    transition: transform 0.3s ease;
+    transition: transform 0.6s ease;
 }
 
 .navigation a:hover {
@@ -38,7 +38,7 @@ buton {
     transform: translateY(-4px);
 }
 button:hover {
-   transform: translateY(-20px); 
+   transform: translateY(-10px); 
 }
 
 /* ===== Section accueil : texte à gauche, image à droite ===== */
