@@ -77,3 +77,26 @@ main {
         text-align: center;
     }
 }
+body.sombre {
+    background-color: #1e1e1e;
+    color: #eee;
+}
+
+body.sombre header {
+    background-color: #2c2c2c;
+}
+
+body.sombre .navigation a {
+    color: #eee;
+}
+
+body.sombre .texte p {
+    color: #ccc;
+}
+
+#btn-theme {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
